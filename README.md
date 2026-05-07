@@ -1,6 +1,6 @@
 # 👋 Welcome to My GitHub Profile
 
-Hello! I'm **Senna Sarlo**, a developer passionate about creating meaningful projects.
+Hello! I'm **Maria Clara Senna Sarlo**, prima do @msarlo, a developer passionate about creating meaningful projects.
 
 ## 📊 GitHub Statistics
 
